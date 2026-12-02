@@ -14,7 +14,7 @@ Abra a página [Releases](../../releases/latest) e baixe o arquivo `Curadoria-Se
 2. O instalador **não tem assinatura digital**: o Windows pode mostrar o aviso do SmartScreen. Antes de continuar, confira o código SHA-256 informado na página da versão:
 
    ```powershell
-   Get-FileHash .\Curadoria-Setup-1.4.0.exe -Algorithm SHA256
+   Get-FileHash .\Curadoria-Setup-1.5.0.exe -Algorithm SHA256
    ```
 
 3. É necessário o Google Chrome ou o Microsoft Edge. O restante já vai no programa.
